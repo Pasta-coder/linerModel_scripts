@@ -1,0 +1,15 @@
+%% Script: S4.7_plotdiagnostics_types.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s4007
+  cookd            OK
+  leverage         OK
+  dffits           OK
+  s2_i             OK
+  covratio         OK
+  dfbetas          OK
+  CooksDistance    ERROR: Bad diagnostics plot type.
+  Leverage         OK
+
+CONCLUSION: Valid (lowercase): `cookd, leverage, dffits, s2_i, covratio, dfbetas`. `'CooksDistance'` → ERROR ("Bad diagnostics plot type"). `'Leverage'` (mixed case) → OK.
