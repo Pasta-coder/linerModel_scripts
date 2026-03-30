@@ -1,0 +1,15 @@
+%% Script: S1.10_modelfitvsNull.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s1010
+class: struct
+fields: Fstat, Pvalue, NullModel
+        Fstat: 125.8918
+       Pvalue: 2.8295e-102
+    NullModel: 'constant'
+Manual F = (SSR/(p-1)) / (SSE/(n-p)) = 125.891850
+MATLAB F = 125.891850
+Match: 1
+
+CONCLUSION: Struct with three fields: `Fstat`, `Pvalue`, `NullModel='constant'`. Formula: F = (SSR/(p-1)) / (SSE/(n-p)) where p-1=df_model, n-p=df_error. Fstat matches `anova(mdl,'summary')` Model row F exactly.
