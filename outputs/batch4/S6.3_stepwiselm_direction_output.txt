@@ -1,0 +1,19 @@
+%% Script: S6.3_stepwiselm_direction.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s6003f
+=== Forward-like (start=constant, Lower=constant, Upper=linear) ===
+1. Adding Weight  2. Adding Horsepower  3. Adding Origin
+Result: MPG ~ 1 + Weight + Horsepower + Origin
+=== Backward-like (start=linear) ===
+1. Removing Cylinders
+Result: MPG ~ 1 + Weight + Horsepower + Origin
+=== AIC criterion ===
+1. Adding Weight, AIC = 2263.9385
+2. Adding Horsepower, AIC = 2248.0052
+3. Adding Origin, AIC = 2235.0473
+Result: MPG ~ 1 + Weight + Horsepower + Origin
+AIC PEnter=0.0001 same as default: 1
+
+CONCLUSION: Forward-only: start from `'constant'`, `Lower='constant'` prevents removal. Backward-only: start from `'linear'`, terms removed until Lower bound. Bidirectional: start from `'constant'`, `Lower='constant'`, `Upper='linear'`. AIC ignores PEnter/PRemove confirmed.
