@@ -1,0 +1,23 @@
+%% Script: S1.15_steps_history.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s1015
+Forward History (4x7):
+Columns: Action, TermName, Terms, DF, delDF, FStat, pValue
+    Action       TermName           Terms        DF    delDF    FStat       pValue   
+    ______    ______________    _____________    __    _____    ______    ___________
+    Start     {'1'         }    {[0 0 0 0 0]}    1      NaN      NaN           NaN
+    Add       {'Weight'    }    {2x5 double }    2        1     878.83    6.0153e-102
+    Add       {'Horsepower'}    {3x5 double }    3        1     18.209     2.4885e-05
+    Add       {'Origin'    }    {4x5 double }    9        6     4.1963      0.0004204
+
+Backward History (shows Remove):
+1. Removing Cylinders, FStat = 1.1525, pValue = 0.28371
+    Action       TermName           Terms        DF    delDF    FStat    pValue 
+    ______    ______________    _____________    __    _____    ______   _______
+    Start     {'1 + Weight...'} {5x5 double}   10      NaN      NaN      NaN
+    Remove    {'Cylinders'   }  {4x5 double}    9       -1     1.1525   0.28371
+Actions: Start Remove
+
+CONCLUSION: Columns confirmed: `Action, TermName, Terms, DF, delDF, FStat, pValue`. Remove action: `delDF = -1` (negative), same FStat/pValue format. `Terms` column stores cumulative Terms matrix at each step (cell of doubles). TermName stores the term that was added/removed as char.
