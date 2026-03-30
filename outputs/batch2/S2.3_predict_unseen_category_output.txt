@@ -1,0 +1,13 @@
+%% Script: S2.3_predict_unseen_category.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s2003
+Training levels: England, France, Germany, Italy, Japan, Sweden, USA
+Test origin: <undefined>  isundefined=1
+predict with <undefined>: ypred=NaN  isnan=1
+CI: [NaN, NaN]
+predict with cellstr Australia: ypred=NaN  isnan=1
+predict for USA (reference): ypred=25.2245  isnan=0
+
+CONCLUSION: `<undefined>` categorical → ypred=NaN, CI=[NaN,NaN]. No error. Cellstr 'Australia' → ypred=NaN. No error. Reference level (USA) → valid prediction.
