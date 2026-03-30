@@ -1,0 +1,40 @@
+%% Script: S1.1_property_inventory.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s1001
+Property                            Class               
+---------------------------------------------------------
+ModelFitVsNullModel                 struct              
+Residuals                           table               
+Fitted                              double              
+Diagnostics                         table               
+MSE                                 double              
+Robust                              double              
+RMSE                                double              
+SSE                                 double              
+SST                                 double              
+SSR                                 double              
+NumEstimatedCoefficients            double              
+Formula                             classreg.regr.LinearFormula
+LogLikelihood                       double              
+DFE                                 double              
+CoefficientCovariance               double              
+CoefficientNames                    cell                
+
+Coefficients                        table               
+Rsquared                            struct              
+ModelCriterion                      struct              
+VariableInfo                        table               
+NumVariables                        double              
+VariableNames                       cell                
+NumPredictors                       double              
+PredictorNames                      cell                
+ResponseName                        char                
+NumObservations                     double              
+Steps                               double              
+ObservationInfo                     table               
+Variables                           table               
+ObservationNames                    cell
+
+CONCLUSION: 30 properties total. 8 were missing from the V3 proposal: `ModelFitVsNullModel` (struct), `Robust` (double, always empty), `Steps` (empty for fitlm / struct for stepwiselm), `NumVariables`, `VariableNames`, `PredictorNames`, `ResponseName`, `ObservationNames`.
