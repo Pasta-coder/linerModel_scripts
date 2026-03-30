@@ -1,0 +1,24 @@
+%% Script: S1.2_coefficients_format.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s1002
+--- Coefficients table ---
+                    Estimate      SE        tStat      pValue  
+                   __________  __________  ________  ___________
+(Intercept)          42.512      1.1091     38.329   3.8357e-133
+Weight             -0.0047895  0.00054792  -8.7413    7.3328e-17
+Horsepower         -0.053138   0.011006    -4.8282    1.9951e-06
+Origin_Japan         2.8194     0.65152     4.3274    1.9276e-05
+Origin_Germany       1.6344     0.79713     2.0503    0.041016  
+Origin_France        0.2828     1.296       0.2182    0.82739   
+Origin_Sweden       -0.905      1.3472     -0.67176   0.50214   
+Origin_Italy         0.5639     1.5371      0.36685   0.71393   
+Origin_England       9.1378     4.1571      2.1981    0.028539  
+
+Column names: Estimate, SE, tStat, pValue
+Row names: (Intercept), Weight, Horsepower, Origin_Japan, Origin_Germany, Origin_France, Origin_Sweden, Origin_Italy, Origin_England
+Size: 9x4
+First row name (intercept): '(Intercept)'
+
+CONCLUSION: Columns are `Estimate, SE, tStat, pValue`. Intercept row name is `'(Intercept)'` with parentheses. Categorical dummy naming format: `'VarName_LevelName'` (underscore, not colon). Reference group for char `Origin` input = USA (see S1.9 for rule).
