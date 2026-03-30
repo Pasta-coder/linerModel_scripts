@@ -1,0 +1,23 @@
+%% Script: S1.11_steps_property.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s1001  (script labeled s1001 in session)
+Steps from fitlm:
+  class: double
+  value: [empty]
+Steps from stepwiselm:
+  class: struct
+  Fields: Start, Lower, Upper, Criterion, PEnter, PRemove, History
+  Criterion: SSE
+  PEnter: 0.0500  PRemove: 0.1000
+  History size: 4x7
+  History columns: Action, TermName, Terms, DF, delDF, FStat, pValue
+      Action       TermName           Terms        DF    delDF    FStat       pValue   
+      ______    ______________    _____________    __    _____    ______    ___________
+      Start     {'1'         }    {[0 0 0 0 0]}    1      NaN      NaN           NaN
+      Add       {'Weight'    }    {2x5 double }    2        1     878.83    6.0153e-102
+      Add       {'Horsepower'}    {3x5 double }    3        1     18.209     2.4885e-05
+      Add       {'Origin'    }    {4x5 double }    9        6     4.1963      0.0004204
+
+CONCLUSION: `fitlm`: Steps = `[]` (empty double). `stepwiselm`: Steps = struct with `{Start, Lower, Upper, Criterion='SSE', PEnter=0.05, PRemove=0.10, History[Nx7 table]}`. History columns: `Action, TermName, Terms, DF, delDF, FStat, pValue`. Actions: `'Start'`, `'Add'`, `'Remove'`. `delDF` = +k for Add, -k for Remove, NaN for Start.
