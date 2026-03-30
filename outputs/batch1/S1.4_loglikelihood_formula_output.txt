@@ -1,0 +1,19 @@
+%% Script: S1.4_loglikelihood_formula.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s1004
+MATLAB LogLikelihood = -1108.523629
+LL using sigma2=SSE/n   = -1108.523629  diff=2.956e-12
+LL using sigma2=SSE/DFE = -1113.076092  diff=4.552e+00
+AIC  (MATLAB) = 2235.047259
+AICc (MATLAB) = 2235.518463
+BIC  (MATLAB) = 2270.788615
+CAIC (MATLAB) = 2279.788615
+Manual: -2*LL + 2*p     = 2235.047259
+Manual: -2*LL + 2*(p+1) = 2237.047259
+Manual AICc (k=p):   -2*LL + 2*p + 2*p*(p+1)/(n-p-1) = 2235.518463
+Manual BIC: -2*LL + p*log(n) = 2270.788615
+Manual CAIC: -2*LL + p*(log(n)+1) = 2279.788615
+
+CONCLUSION: Uses SSE/n (MLE estimator). Diff from MLE formula: 2.956e-12 (match). Diff from MSE formula: 4.552 (no match). AIC = -2LL + 2p (k=p, NOT p+1). AICc = -2LL + 2p + 2p(p+1)/(n-p-1). BIC = -2LL + p·log(n). CAIC = -2LL + p·(log(n)+1).
