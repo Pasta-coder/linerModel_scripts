@@ -1,0 +1,14 @@
+%% Script: S7.2_step_method.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s7002f
+1. Adding Horsepower, FStat = 18.2094, pValue = 2.48848e-05
+After step(): MPG ~ 1 + Weight + Horsepower
+Return class: LinearModel
+After step(NSteps=1): MPG ~ 1 + Weight + Horsepower
+1. Adding Horsepower, AIC = 2248.0052
+After step(Criterion=aic): MPG ~ 1 + Weight + Horsepower
+After step(Upper=linear): MPG ~ 1 + Weight + Horsepower
+
+CONCLUSION: `step()`: adds one term (Horsepower to Weight-only model). Returns `LinearModel`. `NSteps=1` works. `Criterion='aic'` works (shows "AIC = value" in verbose). `Upper='linear'` works.
