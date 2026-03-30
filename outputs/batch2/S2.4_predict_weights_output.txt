@@ -1,0 +1,12 @@
+%% Script: S2.4_predict_weights.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s2004
+Weighted model, default predict:
+   18.8390  18.3015  19.3764
+   16.1316  15.2415  17.0218
+   18.1412  17.3440  18.9385
+Weights in predict: INVALID — Invalid parameter name: Weights.
+
+CONCLUSION: `'Weights'` raises "Invalid parameter name: Weights." predict does NOT accept per-new-point weights.
