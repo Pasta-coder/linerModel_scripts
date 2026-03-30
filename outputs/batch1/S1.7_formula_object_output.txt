@@ -1,0 +1,24 @@
+%% Script: S1.7_formula_object.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s1007
+class(Formula): classreg.regr.LinearFormula
+Formula as string (disp): MPG ~ 1 + Weight + Horsepower + Origin
+Formula properties:
+  FunctionCalls         class=cell
+  ResponseName          class=char
+  VariableNames         class=cell
+  Link                  class=char
+  Terms                 class=double
+  ModelFun              class=function_handle
+  InModel               class=logical
+  LinearPredictor       class=char
+  PredictorNames        class=cell
+  TermNames             class=cell
+  HasIntercept          class=logical
+  NTerms                class=double
+  NVars                 class=double
+  NPredictors           class=double
+
+CONCLUSION: Class is `classreg.regr.LinearFormula`. Display format: `'MPG ~ 1 + Weight + Horsepower + Origin'` (uses `1` for intercept). Properties include `Terms` (double = binary Terms matrix), `HasIntercept`, `TermNames`, `InModel`, etc.
