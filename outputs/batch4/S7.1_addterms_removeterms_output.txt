@@ -1,0 +1,14 @@
+%% Script: S7.1_addterms_removeterms.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s7001
+addTerms Horsepower: MPG ~ 1 + Weight + Horsepower
+addTerms Origin: MPG ~ 1 + Weight + Origin
+CoefficientNames: (Intercept), Weight, Origin_Japan, Origin_Germany, Origin_France, Origin_Sweden, Origin_Italy, Origin_England
+addTerms interaction: MPG ~ 1 + Weight + Weight:Horsepower
+removeTerms Horsepower: MPG ~ 1 + Weight + Origin
+Before DFE=383  After DFE=384
+Origin preserved: 1
+
+CONCLUSION: `addTerms(mdl, 'Horsepower')` → string input works. `addTerms(mdl, 'Weight:Horsepower')` → interaction string works. Returns `LinearModel`. DFE increases by 1 after `removeTerms('Horsepower')` (383→384). CategoricalVars preserved through addTerms.
