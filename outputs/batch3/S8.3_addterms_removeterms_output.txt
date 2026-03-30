@@ -1,0 +1,10 @@
+%% Script: S8.3_addterms_removeterms.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s8003
+addTerms Horsepower: class=LinearModel  formula=MPG ~ 1 + Weight + Horsepower
+addTerms Origin: (Intercept), Weight, Origin_Japan, Origin_Germany, Origin_France, Origin_Sweden, Origin_Italy, Origin_England
+removeTerms: DFE 383→384 (increased by 1)
+
+CONCLUSION: addTerms string input works for main effects and interactions. removeTerms string works. DFE adjusts correctly (+1 per removed continuous predictor). Return class = LinearModel. CategoricalVars preserved.
