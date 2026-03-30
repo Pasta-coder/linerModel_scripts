@@ -1,0 +1,10 @@
+%% Script: S1.14_observationnames.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s1013
+Without row names: class=cell  size=0x0
+With row names: class=cell  numel=392
+First 3: car_1, car_2, car_3
+
+CONCLUSION: `0×0 cell` when table has no row names. Cell array of strings when table has `Properties.RowNames` set.
