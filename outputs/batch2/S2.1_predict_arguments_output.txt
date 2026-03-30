@@ -1,0 +1,17 @@
+%% Script: S2.1_predict_arguments.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s2001
+Default output:
+   18.8217  18.2817  19.3616
+   16.0566  15.1537  16.9595
+   18.0846  17.2793  18.8899
+curve CI width (pt 1):       1.079861
+observation CI width (pt 1): 16.313212
+simultaneous CI width (pt 1): 2.273731
+90pct CI width: 0.905574
+95pct CI width: 1.079861
+Weights in predict: INVALID — Invalid parameter name: Weights.
+
+CONCLUSION: Valid args: `'Prediction'` ('curve'/'observation'), `'Simultaneous'` (true/false), `'Alpha'` (default 0.05). Default = curve, non-simultaneous, alpha=0.05. `'Weights'` is **INVALID** — raises "Invalid parameter name: Weights."
