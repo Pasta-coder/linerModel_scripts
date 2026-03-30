@@ -1,0 +1,49 @@
+%% Script: S5.11_octave_terms_matrix_indexing.m
+%% Run: GNU Octave
+%% Date: 2026-03
+
+octave:> [run with pkg load statistics; pkg load datatypes]
+=== Binary Terms matrix for y~x1+x2+x1:x2 ===
+Terms size: 4x3
+VariableNames: x1, x2, y
+All rows:
+  Row 1: 0  0  0   [intercept]
+  Row 2: 0  1  0   [x2 main effect]
+  Row 3: 1  0  0   [x1 main effect]
+  Row 4: 1  1  0   [x1:x2 interaction]
+T(end,:) = 1  1  0
+Has x1:x2 row [1,1,?]: 1
+x1:x2 at row 4: 1  1  0
+
+=== Quadratic term: x^2 is a separate variable ===
+Quadratic VariableNames: x, x^2, y
+Terms:
+  Row 1: 0  0  0
+  Row 2: 0  1  0   [x^2]
+  Row 3: 1  0  0   [x]
+x^2 is SEPARATE variable in VariableNames: 1
+No exponent handling needed in lm_design_matrix
+
+=== Shorthand strings (NO tilde) ===
+constant: Terms=1x1  VariableNames=constant
+    VariableNames = {[1,1] = constant}
+    ResponseIdx = [](0x0)
+    Terms = 1
+CONCLUSION: 'constant' parsed as VARIABLE NAME, not keyword.
+fitlm must NEVER pass shorthand strings to parseWilkinsonFormula.
+
+y~1 (intercept only): Terms=1x1
+0
+y~1 gives correct intercept row (all zeros)
+
+=== Linear model column order ===
+VariableNames: x1, x2, x3, y
+Terms matrix (sorted by binary row value):
+   0   0   0   0   [intercept]
+   0   0   1   0   [x3: col 3 → smallest binary when treated as integer]
+   0   1   0   0   [x2]
+   1   0   0   0   [x1]
+Column order diverges from MATLAB: Octave sorts by binary value
+e.g. y~x1+x2 → Octave: (Intercept),x2,x1  MATLAB: (Intercept),x1,x2
+
+CONCLUSION: (1) Terms matrix is binary 0/1. Confirmed 4 rows for `y~x1+x2+x1:x2` (intercept + x2 + x1 + x1:x2). `T(end,:) = [1,1,0]` = x1:x2 row. (2) `x^2` is treated as a **new variable** `'x^2'` in VariableNames — NOT as x with exponent 2. No exponent handling needed. (3) `'constant'` passed as formula → parsed as variable named `constant` (Terms=1×1=[1]). **Shorthands must be pre-expanded by fitlm.** `'y ~ 1'` gives correct intercept row (all zeros, 1×1).
