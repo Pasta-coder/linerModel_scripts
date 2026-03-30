@@ -1,0 +1,14 @@
+%% Script: S4.9_covratio_formula.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s4009
+Formula ((DFE-1+rstud^2)/DFE)^(-p)/(1-h): max_diff=2.220e-16
+Formula (S2_i/MSE)^p/(1-h):                max_diff=1.250e+02 (FAILS globally)
+CONFIRMED: Formula 3 is correct (machine precision match)
+
+%% ============================================================
+%% BATCH 3-5 OUTPUTS (fitlm inputs, stepwiselm, disp)
+%% ============================================================
+
+CONCLUSION: Formula 3: `((DFE-1 + r_stud²)/DFE)^(-p) / (1-h)` matches to 2.22e-16 (machine precision) across all 392 observations. Formula 1 `(S2_i/MSE)^p/(1-h)` matches obs 1 by coincidence but fails globally (max diff 125).
