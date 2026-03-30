@@ -1,0 +1,19 @@
+%% Script: S4.1_residuals_columns.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s4001
+Column names: Raw, Pearson, Studentized, Standardized
+Size: 392x4
+      Raw       Pearson   Studentized  Standardized
+   -0.82168   -0.1985    -0.19869      -0.19894    
+   -1.0566    -0.25526   -0.25653      -0.25685    
+   -0.084603  -0.020439  -0.020513     -0.020539   
+   -2.099     -0.50708   -0.5091       -0.50959    
+   -1.5537    -0.37535   -0.37613      -0.37655    
+Row 1 manual checks:
+Pearson = raw/sqrt(MSE) = -0.198504  reported=-0.198504  match=1
+Standardized = raw/sqrt(MSE*(1-h)) = -0.198942  reported=-0.198942  match=1
+Studentized (external LOO) = -0.198692  reported=-0.198692  match=1
+
+CONCLUSION: `Raw = y - X*beta`. `Pearson = raw/sqrt(MSE)`. `Standardized = raw/sqrt(MSE*(1-h))`. `Studentized = raw/sqrt(S2_i*(1-h))` where S2_i is the leave-one-out MSE — this is **externally** studentized (exact), not an approximation.
