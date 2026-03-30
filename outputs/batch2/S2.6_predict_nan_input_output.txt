@@ -1,0 +1,10 @@
+%% Script: S2.6_predict_nan_input.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s2006
+ypred with NaN in row 2: [18.8217, NaN, 18.0846]
+Row 2 is NaN: 1
+CI row 2: [NaN, NaN]
+
+CONCLUSION: NaN in predictor → ypred=NaN for that row, CI=[NaN,NaN]. No error, no skip.
