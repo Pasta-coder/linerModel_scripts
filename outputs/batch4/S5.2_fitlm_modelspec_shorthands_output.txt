@@ -1,0 +1,12 @@
+%% Script: S5.2_fitlm_modelspec_shorthands.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s5002
+constant      -> MPG ~ 1
+linear        -> MPG ~ 1 + Weight + Horsepower
+interactions  -> MPG ~ 1 + Weight*Horsepower
+quadratic     -> MPG ~ 1 + Weight*Horsepower + Weight^2 + Horsepower^2
+purequadratic -> MPG ~ 1 + Weight + Horsepower + Weight^2 + Horsepower^2
+
+CONCLUSION: `constant` → `'y ~ 1'`. `linear` → `'y ~ 1 + x1 + x2'`. `interactions` → `'y ~ 1 + x1*x2'` (uses `*` not individual `:` terms). `quadratic` → `interactions + x1^2 + x2^2`. `purequadratic` → `linear + x1^2 + x2^2` (no cross-terms).
