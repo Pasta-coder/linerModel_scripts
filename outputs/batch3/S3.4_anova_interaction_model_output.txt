@@ -1,0 +1,24 @@
+%% Script: S3.4_anova_interaction_model.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s3004f
+--- anova(mdl, 'components') ---   (interaction model)
+                         SumSq     DF     MeanSq      F         pValue  
+Weight                   1309.2      1    1309.2    87.088    8.6286e-19
+Horsepower               399.42      1    399.42    26.569    4.0886e-07
+Origin                   249.25      6    41.542    2.7633      0.012161
+Weight:Horsepower        819.67      1    819.67    54.523     9.715e-13
+Error                    5742.8    382    15.033                        
+--- 'oldcomponents' === IDENTICAL to components ---
+--- 'newcomponents' === IDENTICAL to components ---
+--- default === IDENTICAL to components ---
+
+Term-by-term SS comparison:
+Term                       components  oldcomponents  newcomponents
+Weight                      1309.2334      1309.2334      1309.2334
+Horsepower                   399.4185       399.4185       399.4185
+Origin                       249.2535       249.2535       249.2535
+Weight:Horsepower            819.6706       819.6706       819.6706
+
+CONCLUSION: All three give **identical** output even on a model with interaction terms (`Weight:Horsepower`). SS values identical to 4+ decimal places.
