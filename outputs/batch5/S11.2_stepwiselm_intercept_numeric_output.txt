@@ -1,0 +1,15 @@
+%% Script: S11.2_stepwiselm_intercept_numeric.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s11002
+fitlm Intercept=false: y ~ x  HasIntercept=0
+1. Adding x, FStat = 367.5339, pValue = 4.24514e-35
+stepwiselm Intercept=false: y ~ x  HasIntercept=0
+y~x-1 starting model: y ~ x  HasIntercept=0
+
+%% ============================================================
+%% OCTAVE OUTPUTS
+%% ============================================================
+
+CONCLUSION: With numeric-only data: works. `HasIntercept=0`, formula = `'y ~ x'`. `'y ~ x - 1'` as starting model also works. stepwiselm S6.7 failure (ignored) was specific to carbig categorical data.
