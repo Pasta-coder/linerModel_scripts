@@ -1,0 +1,18 @@
+%% Script: S1.6_observationinfo.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s1006
+ObservationInfo size: 406x4
+Column names: Weights, Excluded, Missing, Subset
+Number of Missing rows: 14
+    Weights  Excluded  Missing  Subset
+    _______  ________  _______  ______
+       1       false    true    false 
+       1       false    true    false 
+       1       false    true    false 
+    Weights  Excluded  Missing  Subset
+    _______  ________  _______  ______
+       1       false    false   true
+
+CONCLUSION: Columns are `Weights, Excluded, Missing, Subset`. Size = original_n × 4 (includes NaN rows). `Subset=true` = row was used in fit (not excluded, not missing). Missing rows have `Excluded=false, Missing=true, Subset=false`.
