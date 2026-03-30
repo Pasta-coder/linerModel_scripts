@@ -1,0 +1,30 @@
+%% Script: S11.1_no_intercept_disp.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s11001
+Formula string: MPG ~ Weight + Horsepower + Origin
+HasIntercept: 0
+disp output:
+Linear regression model:
+    MPG ~ Weight + Horsepower + Origin
+
+Estimated Coefficients:
+                   Estimate         SE         tStat       pValue  
+    Weight        -0.0038731    0.00063955     -6.056      3.327e-09
+    Horsepower     -0.058091      0.012959    -4.4826     9.7463e-06
+    Origin_France     40.707        1.8087     22.506     3.8875e-72
+    Origin_Germany    42.414        1.1737     36.136     1.298e-125
+    Origin_Italy      41.475           1.9     21.829     2.8627e-69
+    Origin_Japan      43.691       0.98459     44.375    3.0358e-153
+    Origin_Sweden     39.502        1.8662     21.167     1.8426e-66
+    Origin_USA        40.011        1.2845     31.149    3.8671e-107
+
+Number of observations: 392, Error degrees of freedom: 384
+Root Mean Squared Error: 4.88
+
+[NO R-squared line, NO F-statistic line in footer]
+Rsquared: Ordinary=0.6165 Adjusted=0.6095  [property exists but not shown in disp]
+SST: 23818.9935  [property exists]
+
+CONCLUSION: Formula displays as `'MPG ~ Weight + Horsepower + Origin'` (no `'1 +'`). No `(Intercept)` row in Coefficients. Footer has ONLY 2 lines: `"Number of observations: N, Error degrees of freedom: DFE"` and `"Root Mean Squared Error: X.XX"`. R-squared line and F-statistic line are **ABSENT**. However, `mdl.Rsquared` and `mdl.SST` properties still exist on the object.
