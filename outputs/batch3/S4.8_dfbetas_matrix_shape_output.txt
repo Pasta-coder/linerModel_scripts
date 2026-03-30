@@ -1,0 +1,13 @@
+%% Script: S4.8_dfbetas_matrix_shape.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s4008
+size(diag.Dfbetas) = [392  9]  class=double
+NumCoefficients = 9 → Dfbetas is n×p matrix
+First row (all 9 coefs): 0.000260  0.001289  -0.002955  -0.000074  -0.000070  -0.000051  -0.000017  0.000075  -0.000714
+diag{1,'Dfbetas'}: [1x9 double as above]
+diag{:,'Dfbetas'} size: [392  9]
+Simple 2-coef model: Dfbetas size=[30  2]
+
+CONCLUSION: Confirmed n×p = [392, 9] for 9-coefficient model. [30, 2] for 2-coefficient model. Each row = per-coefficient influence for one observation. Earlier `diag.Dfbetas(1) = scalar` was linear indexing (1,1) element.
