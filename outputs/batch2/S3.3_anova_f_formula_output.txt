@@ -1,0 +1,14 @@
+%% Script: S3.3_anova_f_formula.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s3003f
+Manual F-stat verification (using default anova):
+Term             SS        DF  F_reported   F_manual    match
+Weight           1309.233    1     76.4101     76.4101  1
+Horsepower        399.419    1     23.3110     23.3110  1
+Origin            431.407    6      4.1963      4.1963  1
+DFE = 383, MSE = 17.134305
+Error SS matches mdl.SSE: 1
+
+CONCLUSION: F = SumSq/(DF×MSE) confirmed for all terms. Error SS = `mdl.SSE` exactly.
