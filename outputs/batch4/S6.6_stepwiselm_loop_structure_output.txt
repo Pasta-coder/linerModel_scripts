@@ -1,0 +1,21 @@
+%% Script: S6.6_stepwiselm_loop_structure.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s6006
+=== Verbose=2 full candidate list ===
+   pValue for adding Weight is 6.0153e-102
+   pValue for adding Horsepower is 7.032e-81
+   pValue for adding Origin is 8.5421e-34
+1. Adding Weight, FStat = 878.8309, pValue = 6.015296e-102
+   pValue for adding Horsepower is 2.4885e-05
+   pValue for adding Origin is 0.003499
+2. Adding Horsepower, FStat = 18.2094, pValue = 2.48848e-05
+   pValue for adding Origin is 0.0004204
+3. Adding Origin, FStat = 4.1963, pValue = 0.0004204
+   No candidate terms to add
+   pValue for removing Weight is 7.3328e-17
+   pValue for removing Horsepower is 1.9951e-06
+Final: MPG ~ 1 + Weight + Horsepower + Origin
+
+CONCLUSION: Alternating (not simultaneous). Steps 1-3: only "pValue for adding X" shown. After final forward step: "No candidate terms to add", THEN "pValue for removing X" checked. So: forward phase first, then backward phase in each iteration.
