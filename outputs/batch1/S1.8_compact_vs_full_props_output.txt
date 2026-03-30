@@ -1,0 +1,41 @@
+%% Script: S1.8_compact_vs_full_props.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s1008
+class(compact(mdl)): classreg.regr.CompactLinearModel
+Properties in LinearModel but NOT in CompactLinearModel:
+  Diagnostics
+  Fitted
+  ModelFitVsNullModel
+  ObservationInfo
+  ObservationNames
+  Residuals
+  Steps
+  Variables
+Properties in BOTH:
+  CoefficientCovariance
+  CoefficientNames
+  Coefficients
+  DFE
+  Formula
+  LogLikelihood
+  MSE
+  ModelCriterion
+  NumCoefficients
+  NumEstimatedCoefficients
+  NumObservations
+  NumPredictors
+  NumVariables
+  PredictorNames
+  RMSE
+  ResponseName
+  Robust
+  Rsquared
+  SSE
+  SSR
+  SST
+  VariableInfo
+  VariableNames
+
+CONCLUSION: Absent from compact: `Diagnostics, Fitted, ModelFitVsNullModel, ObservationInfo, ObservationNames, Residuals, Steps, Variables`. SST/SSR/SSE and all coefficient stats ARE on compact.
