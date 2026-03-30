@@ -1,0 +1,9 @@
+%% Script: S4.5_diagnostics_storability.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s4005
+Studentized from S2_i formula: max diff = 0.000e+00  match=1
+S2_i formula match: max diff = 0.000e+00
+
+CONCLUSION: Yes. Studentized = `raw/sqrt(S2_i*(1-h))` where S2_i is computed analytically from MSE, raw residuals, and leverage. Match confirmed (max diff 0).
