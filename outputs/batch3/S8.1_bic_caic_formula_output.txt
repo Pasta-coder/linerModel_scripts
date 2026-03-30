@@ -1,0 +1,12 @@
+%% Script: S8.1_bic_caic_formula.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s8001
+MATLAB BIC  = 2270.788615
+MATLAB CAIC = 2279.788615
+Manual -2LL + p*log(n)     = 2270.788615  match=1
+Manual BIC + p             = 2279.788615  match=1
+Manual -2LL + p*(log(n)+1) = 2279.788615  match=1
+
+CONCLUSION: `BIC = -2LL + p·log(n)` (confirmed, match=1). `CAIC = -2LL + p·(log(n)+1)` = `BIC + p` (confirmed, match=1).
