@@ -1,0 +1,30 @@
+%% Script: S3.2_anova_type_strings.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s3002f
+=== anova(mdl, 'summary') ===
+                     SumSq     DF     MeanSq      F         pValue   
+                     ______    ___    ______    ______    ___________
+Total                 23819    391    60.918                         
+Model                 17257      8    2157.1    125.89    2.8295e-102
+Residual             6562.4    383    17.134                         
+. Lack of fit        6484.6    374    17.338    2.0039        0.12493
+. Pure error          77.87      9    8.6522                         
+Row names: Total, Model, Residual, . Lack of fit, . Pure error
+Col names: SumSq, DF, MeanSq, F, pValue
+
+=== anova(mdl, 'components') ===
+              SumSq     DF     MeanSq      F         pValue  
+              ______    ___    ______    ______    __________
+Weight        1309.2      1    1309.2     76.41    7.3328e-17
+Horsepower    399.42      1    399.42    23.311    1.9951e-06
+Origin        431.41      6    71.901    4.1963     0.0004204
+Error         6562.4    383    17.134                        
+Row names: Weight, Horsepower, Origin, Error
+
+=== anova(mdl, 'oldcomponents') === [identical to components]
+=== anova(mdl, 'newcomponents') === [identical to components]
+=== anova(mdl) default === [identical to components]
+
+CONCLUSION: `'summary'` = completely different table (Total/Model/Residual/Lack of fit). `'components'` = per-term SS (default). `'oldcomponents'` = identical to `'components'`. `'newcomponents'` = identical to `'components'`. `'marginal'` = **INVALID** (error). `'component'` (singular) = **INVALID**.
