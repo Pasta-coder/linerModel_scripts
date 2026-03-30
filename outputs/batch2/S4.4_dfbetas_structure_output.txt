@@ -1,0 +1,15 @@
+%% Script: S4.4_dfbetas_structure.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s4004
+size(diag.Dfbetas) = [392  9]
+class: double
+NumCoefficients = 9  → Dfbetas is n×p matrix
+First 3 Dfbetas rows:
+  1.0e-03 * [0.2603  0.3368  -0.0386  ...]
+diag{1,'Dfbetas'}: [0.00026  0.00129  -0.00296  -7.4e-5  -7.0e-5  -5.1e-5  -1.7e-5  7.5e-5  -7.1e-4]
+diag{:,'Dfbetas'} size: [392  9]
+HatMatrix row 1: 0.004401  Leverage(1): 0.004401  same=1
+
+CONCLUSION: `size(diag.Dfbetas) = [392, 9]` — it is an **n×p matrix**, one value per (observation, coefficient) pair. `diag{1,'Dfbetas'}` = 1×9 row vector. `HatMatrix` column = just `Leverage` (scalar per row), NOT the full hat matrix row.
