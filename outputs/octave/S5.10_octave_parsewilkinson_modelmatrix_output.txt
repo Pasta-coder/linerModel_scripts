@@ -1,0 +1,32 @@
+%% Script: S5.10_octave_parsewilkinson_modelmatrix.m
+%% Run: GNU Octave
+%% Date: 2026-03
+
+octave:> [run with pkg load statistics; pkg load datatypes]
+=== model_matrix mode: basic linear ===
+X size: 10x3
+col names: (Intercept), x2, x1
+X col 1 all ones: 1
+yout size: 10x1
+
+=== categorical with model_matrix ===
+X size: 10x4
+col names: (Intercept), x1, g_B, g_C
+Reference for g (absent from names): A
+
+=== CRITICAL: interaction naming format ===
+All col names: (Intercept), x1, g_B, g_C, g_B:x1, g_C:x1
+Interaction cols: g_B:x1, g_C:x1
+Format: categorical label FIRST, then numeric (g_B:x1, not x1:g_B)
+
+=== NaN handling ===
+NaN in row 3: X rows=9 (expected 9, row removed)
+
+=== Numeric g (no CategoricalVars): treated as continuous ===
+Numeric g: X size=10x3  names=(Intercept), x1, g
+Numeric treated as: continuous (no dummy expansion)
+
+=== Cellstr g: auto-detected as categorical ===
+Cellstr g: X size=10x4  names=(Intercept), x1, g_2, g_3
+
+CONCLUSION: (1) Column order: Octave sorts by binary row value → `y~x1+x2` gives `(Intercept), x2, x1` (not x1,x2). **Known divergence from MATLAB.** (2) Interaction naming: categorical label first → `g_B:x1` (not `x1:g_B`). **Known divergence from MATLAB.** (3) NaN handling: NaN rows automatically removed. (4) Numeric columns treated as continuous (no dummy expansion). Must convert to cellstr for categorical treatment. (5) cellstr auto-detected as categorical, reference = first alphabetically.
