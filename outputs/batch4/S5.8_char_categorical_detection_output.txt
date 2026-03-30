@@ -1,0 +1,12 @@
+%% Script: S5.8_char_categorical_detection.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s5008
+Char without CategoricalVars: OK
+IsCategorical for Origin: 1
+NumCoefficients: 9
+cellstr: IsCategorical=1
+Numeric+CategoricalVars: (Intercept), x1, x2, g_2, g_3
+
+CONCLUSION: char matrix → auto-detected, IsCategorical=1. cellstr → auto-detected. Numeric → treated as continuous; needs CategoricalVars to force categorical treatment. Reference for numeric CategoricalVars = first value numerically (g_2, g_3 → g_1 is reference).
