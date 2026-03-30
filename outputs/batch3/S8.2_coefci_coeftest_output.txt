@@ -1,0 +1,17 @@
+%% Script: S8.2_coefci_coeftest.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s8005f
+coefCI size: 9x2
+coefCI (first 3 rows):
+   43.3611   59.9390
+   -0.0059   -0.0037
+   -0.0748   -0.0315
+Manual 95pct CI intercept: [43.361073, 59.938977]
+coefCI intercept:           [43.361073, 59.938977]
+Match: 1
+coefTest Weight=0: p=0.000000  Coefficients p=0.000000  match=1
+coefTest joint Origin: p=0.000420  anova Origin p=0.000420  match=1
+
+CONCLUSION: coefCI = Nx2 matrix. Formula: `[beta ± tinv(1-alpha/2, DFE) × SE]`. Match confirmed to 1e-6. coefTest joint Origin test p-value = anova Origin p-value. Match confirmed.
