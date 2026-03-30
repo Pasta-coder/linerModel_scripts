@@ -1,0 +1,11 @@
+%% Script: S5.6_formula_numeric_input.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s5007 (labeled as s5007 in session)
+Formula string with numeric: OK
+Formula: y ~ 1 + x1 + x2
+Default model with VarNames: response ~ 1 + A + B + C
+Shorthand interactions: y ~ 1 + x1*x2 + x1*x3 + x2*x3
+
+CONCLUSION: Yes. `fitlm(X, y, 'y ~ x1 + x2')` works (only uses x1,x2, ignores x3). VarNames arg works. Shorthand works.
