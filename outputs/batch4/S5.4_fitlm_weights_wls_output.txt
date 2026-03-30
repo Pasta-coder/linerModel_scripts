@@ -1,0 +1,10 @@
+%% Script: S5.4_fitlm_weights_wls.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s5004
+OLS MSE: 0.787140
+WLS MSE: 0.672115
+WLS MSE manual = sum(w.*r^2)/DFE = 0.672115  match=1
+
+CONCLUSION: `MSE = sum(w .* r.²) / DFE`. Confirmed match.
