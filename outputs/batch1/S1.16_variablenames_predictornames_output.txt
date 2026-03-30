@@ -1,0 +1,25 @@
+%% Script: S1.16_variablenames_predictornames.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s016
+VariableNames (class=cell):
+    {'Weight'    }
+    {'Horsepower'}
+    {'MPG'       }
+    {'Origin'    }
+PredictorNames (class=cell):
+    {'Weight'    }
+    {'Horsepower'}
+    {'Origin'    }
+ResponseName: MPG
+numel(VariableNames) = 4
+numel(PredictorNames) = 3
+NumVariables = 4
+NumPredictors = 3
+
+%% ============================================================
+%% BATCH 2 OUTPUTS
+%% ============================================================
+
+CONCLUSION: `VariableNames`: cell array, all variable names including response. `PredictorNames`: cell array, predictor names only (no response). `ResponseName`: char scalar. `numel(VariableNames) = NumVariables = NumPredictors + 1`.
