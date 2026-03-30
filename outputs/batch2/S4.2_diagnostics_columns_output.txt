@@ -1,0 +1,10 @@
+%% Script: S4.2_diagnostics_columns.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s4002
+Diagnostics columns: Leverage, CooksDistance, Dffits, S2_i, CovRatio, Dfbetas, HatMatrix
+Cook's D max diff: 1.388e-17  match=1
+DFFITS = Studentized*sqrt(h/(1-h)) max diff: 0.000e+00  match=1
+
+CONCLUSION: 7 columns: `Leverage, CooksDistance, Dffits, S2_i, CovRatio, Dfbetas, HatMatrix`. Cook's D formula `r²·h/(p·MSE·(1-h)²)` confirmed (max diff 1.4e-17). DFFITS = Studentized × sqrt(h/(1-h)) confirmed (max diff 0).
