@@ -1,0 +1,15 @@
+%% Script: S10.6_steps_history_remove.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s10006f
+1. Removing Cylinders, FStat = 1.1525, pValue = 0.28371
+Final: MPG ~ 1 + Weight + Horsepower + Origin
+History:
+    Action       TermName                Terms        DF    delDF    FStat    pValue 
+    ______    ______________         _____________    __    _____    ______   _______
+    Start     {'1 + Weight...'  }    {5x5 double}    10      NaN      NaN      NaN
+    Remove    {'Cylinders'      }    {4x5 double}     9       -1     1.1525   0.28371
+Columns: Action, TermName, Terms, DF, delDF, FStat, pValue
+
+CONCLUSION: `Action='Remove'`, `delDF=-1` (negative), FStat and pValue for the removed term. Terms column stores the updated Terms matrix after removal. TermName = name of removed term (char).
