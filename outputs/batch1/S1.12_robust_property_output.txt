@@ -1,0 +1,9 @@
+%% Script: S1.12_robust_property.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s1012
+Robust on LinearModel: class=double  isempty=1
+Robust on compact:     class=double  isempty=1
+
+CONCLUSION: `Robust = []` (empty double) on both LinearModel and CompactLinearModel. No special structure.
