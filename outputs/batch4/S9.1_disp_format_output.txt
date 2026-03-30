@@ -1,0 +1,33 @@
+%% Script: S9.1_disp_format.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s9001
+=== disp(LinearModel) ===
+Linear regression model:
+    MPG ~ 1 + Weight + Horsepower + Origin
+
+Estimated Coefficients:
+                   Estimate         SE         tStat       pValue  
+                  __________    __________    _______    __________
+    (Intercept)        51.65        4.2158     12.252    2.4032e-29
+    Weight        -0.0047895    0.00054792    -8.7413    7.3328e-17
+    Horsepower     -0.053138      0.011006    -4.8282    1.9951e-06
+    Origin_France     -8.855        4.3268    -2.0465      0.041385
+    Origin_Germany   -7.5035        4.1944    -1.7889      0.074414
+    Origin_Italy     -8.5739        4.3919    -1.9522       0.05164
+    Origin_Japan     -6.3184        4.1665    -1.5165       0.13023
+    Origin_Sweden    -10.043        4.3431    -2.3124      0.021286
+    Origin_USA       -9.1378        4.1571    -2.1981      0.028539
+
+Number of observations: 392, Error degrees of freedom: 383
+Root Mean Squared Error: 4.14
+R-squared: 0.724,  Adjusted R-Squared: 0.719
+F-statistic vs. constant model: 126, p-value = 2.83e-102
+
+=== disp(CompactLinearModel) ===
+Compact linear regression model:
+    MPG ~ 1 + Weight + Horsepower + Origin
+[identical body and footer]
+
+CONCLUSION: LinearModel: `"Linear regression model:\n    formula\n\nEstimated Coefficients:\n ...\n\nNumber of observations: N, Error degrees of freedom: DFE\nRoot Mean Squared Error: X.XX\nR-squared: X.XXX,  Adjusted R-Squared: X.XXX\nF-statistic vs. constant model: XXX, p-value = X.XXe-XXX"`. CompactLinearModel: IDENTICAL except first line = `"Compact linear regression model:"`.
