@@ -1,0 +1,13 @@
+%% Script: S6.1_stepwiselm_defaults.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s6001
+=== stepwiselm with all defaults ===
+1. Adding Weight, FStat = 878.8309, pValue = 6.015296e-102
+2. Adding Horsepower, FStat = 18.2094, pValue = 2.48848e-05
+3. Adding Weight:Horsepower, FStat = 64.8709, pValue = 9.93362e-15
+4. Adding Origin, FStat = 2.7633, pValue = 0.012161
+Final formula: MPG ~ 1 + Origin + Weight*Horsepower
+
+CONCLUSION: Default `Upper` includes interactions (visible: `Weight:Horsepower` added in step 3). Default `Criterion='SSE'` (p-value mode). Default `PEnter=0.05`, `PRemove=0.10`. Verbose=1 shows per-step FStat and pValue.
