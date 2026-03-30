@@ -1,0 +1,16 @@
+%% Script: S1.5_variableinfo.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s1005
+--- VariableInfo ---
+              Class           Range         InModel  IsCategorical
+           __________  _______________  _______  _____________
+Weight     {'double'}  {[1613 5140]}    true     false        
+Horsepower {'double'}  {[  46  230]}    true     false        
+MPG        {'double'}  {[ 9  46.6000]}  false    false        
+Origin     {'char'  }  {7x7 char    }   true     true         
+Column names: Class, Range, InModel, IsCategorical
+Row names: Weight, Horsepower, MPG, Origin
+
+CONCLUSION: Columns are `Class, Range, InModel, IsCategorical`. GroupSize is **NOT** a public column. `InModel` was missing from V3 proposal. No `GroupSize` in public API.
