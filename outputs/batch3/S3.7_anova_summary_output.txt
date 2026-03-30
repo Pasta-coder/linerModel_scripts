@@ -1,0 +1,23 @@
+%% Script: S3.7_anova_summary.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s3007
+=== summary on real data (categorical: replicates exist) ===
+                     SumSq     DF     MeanSq      F         pValue   
+Total                 23819    391    60.918                         
+Model                 17257      8    2157.1    125.89    2.8295e-102
+Residual             6562.4    383    17.134                         
+. Lack of fit        6484.6    374    17.338    2.0039        0.12493
+. Pure error          77.87      9    8.6522                         
+
+=== summary on unique continuous predictors (no replicates) ===
+                SumSq     DF    MeanSq      F         pValue  
+Total            10368    49    211.59                        
+Model            10309     2    5154.3    4087.6    1.9588e-53
+Residual        59.264    47    1.2609                        
+[NO Lack of fit rows]
+
+ModelFitVsNullModel.Fstat = anova summary Model F: match=1
+
+CONCLUSION: Lack of fit rows appear ONLY when replicate observations exist (e.g. with categorical predictors creating duplicate X rows). For unique continuous X: no LOF rows (just Total/Model/Residual). Intercept-only model: Model F=Inf, pValue=NaN.
