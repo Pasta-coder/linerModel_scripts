@@ -1,0 +1,19 @@
+%% Script: S4.3_compact_errors.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s4003
+plotDiagnostics(cmpct):
+  ID: MATLAB:UndefinedFunction
+  Msg: Undefined function 'plotDiagnostics' for input arguments of type 'classreg.regr.CompactLinearModel'.
+cmpct.Diagnostics:
+  ID: MATLAB:noSuchMethodOrField
+  Msg: Unrecognized method, property, or field 'Diagnostics' for class 'classreg.regr.CompactLinearModel'.
+cmpct.Residuals:
+  ID: MATLAB:noSuchMethodOrField
+  Msg: Unrecognized method, property, or field 'Residuals' for class 'classreg.regr.CompactLinearModel'.
+cmpct.Fitted:
+  ID: MATLAB:noSuchMethodOrField
+  Msg: Unrecognized method, property, or field 'Fitted' for class 'classreg.regr.CompactLinearModel'.
+
+CONCLUSION: `plotDiagnostics(cmpct)` → `MATLAB:UndefinedFunction`. `cmpct.Diagnostics/Residuals/Fitted` → `MATLAB:noSuchMethodOrField`.
