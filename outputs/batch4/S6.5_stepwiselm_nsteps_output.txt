@@ -1,0 +1,12 @@
+%% Script: S6.5_stepwiselm_nsteps.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s6005f
+NSteps=1:   MPG ~ 1 + Weight
+NSteps=2:   MPG ~ 1 + Weight + Horsepower
+NSteps=Inf: MPG ~ 1 + Weight + Horsepower
+Step 1 adds 1 term: 1
+Step 2 adds 2 terms total: 1
+
+CONCLUSION: `NSteps=1`: 1 term added. `NSteps=2`: 2 terms added. Each step = one addition OR one removal.
