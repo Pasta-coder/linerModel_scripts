@@ -1,0 +1,13 @@
+%% Script: S3.8_modelfitvsNull_formula.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s3008
+F = (SSR/(p-1)) / (SSE/(n-p)) = 125.891850
+F_MATLAB = 125.891850
+Match: 1
+pValue_manual = 0.0000e+00
+pValue_MATLAB = 2.8295e-102
+Match: 1
+
+CONCLUSION: F = (SSR/(p-1)) / (SSE/(n-p)), where p-1 = df_model (excludes intercept), n-p = df_error. Match confirmed. pValue = 1-fcdf(F, p-1, n-p). Match confirmed.
