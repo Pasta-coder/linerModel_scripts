@@ -1,0 +1,12 @@
+%% Script: S2.5_predict_output_format.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s2005
+Single row: size(ypred)=[1  1]  size(CI)=[1  2]
+5 rows:     size(ypred)=[5  1]  size(CI)=[5  2]
+ypred is column (Nx1): 1
+CI is Nx2: 1
+CI col1 < col2: 1
+
+CONCLUSION: `ypred = [N×1]`, `CI = [N×2]`, `CI(:,1) < CI(:,2)` always.
