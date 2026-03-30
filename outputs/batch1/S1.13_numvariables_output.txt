@@ -1,0 +1,12 @@
+%% Script: S1.13_numvariables.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s10012
+NumVariables  = 4
+NumPredictors = 3
+NumCoefficients = 9
+NumEstimatedCoefficients = 9
+Table had 4 columns total
+
+CONCLUSION: `NumVariables = numel(VariableNames)` = total columns in original table including response = `NumPredictors + 1`. `NumPredictors` = predictor variable count (pre-expansion, not coefficient count).
