@@ -1,0 +1,10 @@
+%% Script: S9.2_coeftest_c_argument.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s9002
+coefTest(L, c=0 default): p=0.000000
+coefTest(L, c=-0.005): p=0.701121
+class of output: double  size=[1  1]
+
+CONCLUSION: `coefTest(mdl, L, c=-0.005)` works. Returns scalar double. `coefTest(mdl, L)` = default c=0.
