@@ -1,0 +1,20 @@
+%% Script: S6.2_stepwiselm_valid_params.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s6002f
+Testing parameter names:
+  Criterion             VALID
+  PEnter                VALID
+  PRemove               VALID (when PRemove > PEnter)
+  NSteps                VALID
+  Verbose               VALID
+  Upper                 VALID
+  Lower                 VALID
+  CategoricalVars       VALID
+  Direction             INVALID
+  Weights               VALID
+  ResponseVar           VALID
+  Intercept             VALID
+
+CONCLUSION: VALID: `Criterion, PEnter, PRemove, NSteps, Verbose, Upper, Lower, CategoricalVars, Weights, Intercept, ResponseVar`. INVALID: `Direction` (raises "Invalid parameter name"). PEnter must be < PRemove in SSE mode.
