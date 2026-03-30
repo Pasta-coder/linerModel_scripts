@@ -1,0 +1,12 @@
+%% Script: S6.4_stepwiselm_categorical.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s6004f
+=== stepwiselm with 3-level categorical ===
+1. Adding x, FStat = 67.5404, pValue = 1.65828e-12
+2. Adding grp, FStat = 34.3699, pValue = 1.07289e-11  [single step, df=L-1=2]
+Result: y ~ 1 + x + grp
+CoefficientNames: (Intercept), x, grp_B, grp_C
+
+CONCLUSION: 3-level categorical `grp` (df=L-1=2) enters as ONE step with a single FStat. CoefficientNames after: `grp_B, grp_C` (reference = grp_A, first alphabetically).
