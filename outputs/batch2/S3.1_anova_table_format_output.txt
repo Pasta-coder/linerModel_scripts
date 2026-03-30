@@ -1,0 +1,16 @@
+%% Script: S3.1_anova_table_format.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s3001
+--- anova(mdl) default output ---
+              SumSq     DF     MeanSq      F         pValue  
+              ______    ___    ______    ______    __________
+Weight        1309.2      1    1309.2     76.41    7.3328e-17
+Horsepower    399.42      1    399.42    23.311    1.9951e-06
+Origin        431.41      6    71.901    4.1963     0.0004204
+Error         6562.4    383    17.134                        
+Column names: SumSq, DF, MeanSq, F, pValue
+Row names: Weight, Horsepower, Origin, Error
+
+CONCLUSION: Columns: `SumSq, DF, MeanSq, F, pValue`. Row names: term names + `'Error'` (not 'Residual'). Origin appears as ONE row with `DF=6` (L-1=7-1), not expanded to individual levels.
