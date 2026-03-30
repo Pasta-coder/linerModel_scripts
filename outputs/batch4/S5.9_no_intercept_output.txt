@@ -1,0 +1,12 @@
+%% Script: S5.9_no_intercept.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s5009
+Intercept=false: y ~ x1 + x2  HasIntercept=0
+NumCoefficients: 2
+[Coefficients table: x1 and x2 only, no intercept row]
+y~0+x: INVALID — Unable to understand the character vector or string scalar 'y ~ 0 + x1 + x2'.
+y~-1+x: y ~ x1 + x2
+
+CONCLUSION: `Intercept=false` parameter: works. `'y ~ -1 + x1'` formula: works. `'y ~ 0 + x1'` formula: **INVALID** (error). No-intercept formula display: `'y ~ x1 + x2'` (no `'0'` or `'-1'`).
