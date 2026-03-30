@@ -1,0 +1,10 @@
+%% Script: S2.2_predict_compact.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s2002
+ypred identical: 1
+CI identical:    1
+Max diff ypred:  0.000e+00
+
+CONCLUSION: `ypred identical: 1`, `CI identical: 1`, `Max diff: 0`. Exact match.
