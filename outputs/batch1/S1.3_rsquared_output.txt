@@ -1,0 +1,11 @@
+%% Script: S1.3_rsquared.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s1003
+class(Rsquared): struct
+Ordinary:  0.7244871502
+Adjusted:  0.7187323126
+All fields: Ordinary, Adjusted
+
+CONCLUSION: Plain struct with exactly two fields: `Ordinary` and `Adjusted`. Nothing else.
