@@ -1,0 +1,10 @@
+%% Script: S5.3_fitlm_exclude.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s5003
+Logical: NumObservations=17
+Index:   NumObservations=17
+Coefficients identical: 1
+
+CONCLUSION: Both produce identical results. `Excluded` column in ObservationInfo reflects the exclusions.
