@@ -1,0 +1,20 @@
+%% Script: S3.5_anova_compact.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s3005f
+anova(compact) succeeded:
+              SumSq     DF     MeanSq      F         pValue  
+Weight        1309.2      1    1309.2     76.41    7.3328e-17
+Horsepower    399.42      1    399.42    23.311    1.9951e-06
+Origin        431.41      6    71.901    4.1963     0.0004204
+Error         6562.4    383    17.134                        
+Numeric values match (within 1e-10):
+  SumSq       max_diff=1.410e-11  match(1e-10)=1
+  DF          max_diff=0.000e+00  match(1e-10)=1
+  MeanSq      max_diff=1.410e-11  match(1e-10)=1
+  F           max_diff=8.242e-13  match(1e-10)=1
+  pValue      max_diff=4.667e-17  match(1e-10)=1
+Row names match: 1
+
+CONCLUSION: `anova(compact)` succeeds. All numeric values match within 1e-10. `isequal` returns 0 only due to floating-point differences (max diff 1.4e-11), not a real difference.
