@@ -1,0 +1,10 @@
+%% Script: S6.7_stepwiselm_weights_intercept.m
+%% Run: MATLAB R2024b, Statistics Toolbox 24.1
+%% Date: 2026-03
+
+>> s6007
+With Weights: MPG ~ 1 + Weight + Horsepower + Origin
+Intercept=false: MPG ~ 1 + Weight + Horsepower + Origin  HasIntercept=1
+[NOTE: Intercept=false appears IGNORED for categorical data with carbig]
+
+CONCLUSION: `Weights=w`: valid, produces different formula. `Intercept=false` with categorical data (carbig): appears ignored (HasIntercept=1). `Intercept=false` with numeric-only data (S11.2): works correctly.
